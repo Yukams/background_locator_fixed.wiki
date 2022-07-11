@@ -20,4 +20,4 @@
 
 ```autoStop```: If true the service will stop as soon as app goes to background
 
-> [Stop on app terminate] (https://github.com/Yukams/background_locator_fixed/wiki/Stop-on-app-terminate)
+> [Stop on app terminate](https://github.com/Yukams/background_locator_fixed/wiki/Stop-on-app-terminate)
