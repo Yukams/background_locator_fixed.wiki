@@ -69,7 +69,7 @@ void startLocationService(){
                     LocationCallbackHandler.notificationCallback)));
 }
 ```
-> More detail on [LocationSettings](https://github.com/rekab-app/background_locator/wiki/LocationSettings-options)
+> More detail on [LocationSettings](https://github.com/Yukams/background_locator_fixed/wiki/LocationSettings-options)
 
 4. Unregister the service when you are done:
 ```dart
