@@ -1,10 +1,10 @@
 ```accuracy```: Accuracy of location, default : ```LocationAccuracy.NAVIGATION```
 
-* LocationAccuracy.NAVIGATION
-* LocationAccuracy.HIGH
-* LocationAccuracy.BALANCED
-* LocationAccuracy.POWERSAVE
-* LocationAccuracy.LOW
+* ```LocationAccuracy.NAVIGATION```
+* ```LocationAccuracy.HIGH```
+* ```LocationAccuracy.BALANCED```
+* ```LocationAccuracy.POWERSAVE```
+* ```LocationAccuracy.LOW```
 
 ```interval```: Interval of request the service make in second only for Android, default : ```5```
 
