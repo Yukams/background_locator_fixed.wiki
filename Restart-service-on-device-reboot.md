@@ -9,7 +9,7 @@
 ...
 ...
 
-    <receiver android:name="rekab.app.background_locator.BootBroadcastReceiver"
+    <receiver android:name="yukams.app.background_locator_2.BootBroadcastReceiver"
             android:enabled="true">
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED"/>
