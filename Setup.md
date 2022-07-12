@@ -30,7 +30,7 @@
 
 1. Add the following lines to AppDelegate class:
 ```swift
-import background_locator
+import background_locator_2
 
 func registerPlugins(registry: FlutterPluginRegistry) -> () {
     if (!registry.hasPlugin("BackgroundLocatorPlugin")) {
