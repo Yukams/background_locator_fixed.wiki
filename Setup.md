@@ -17,7 +17,7 @@
 
 2. Add also the following lines to your ```AndroidManifest.xml```:
 ```xml
-<service android:name="rekab.app.background_locator.IsolateHolderService"
+<service android:name="yukams.app.background_locator_2.IsolateHolderService"
   android:permission="android.permission.FOREGROUND_SERVICE"
   android:exported="true"
   android:foregroundServiceType = "location"/>
