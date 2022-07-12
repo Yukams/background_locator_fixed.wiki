@@ -10,7 +10,7 @@ Your best bet is to convert the project into a SWIFT project. To do so the steps
   * main.m
 * Create a new SWIFT file named **AppDelegate.swift** and paste into it the the following lines:
 ```swift
-import background_locator
+import background_locator_2
 
 func registerPlugins(registry: FlutterPluginRegistry) -> () {
     GeneratedPluginRegistrant.register(with: registry)
