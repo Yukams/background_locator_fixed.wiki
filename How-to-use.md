@@ -26,18 +26,30 @@ Future<void> initPlatformState() async {
     await BackgroundLocator.initialize();
 }
 ```
-2. Create the callback function, Also the notification callback if you need it:
+2. Create the callback function, also the init- and notification callback if you need it:
+
+**Note**: The pragma decorator is necessary and without it callbacks will not work with flutter 3.x
+
 ```dart
+@pragma('vm:entry-point')
 static void callback(LocationDto locationDto) async {
     final SendPort send = IsolateNameServer.lookupPortByName(_isolateName);
     send?.send(locationDto);
-  }
+}
 
 //Optional
+@pragma('vm:entry-point')
+static void initCallback(dynamic _) {
+    print('Plugin initialization');
+}
+
+//Optional
+@pragma('vm:entry-point')
 static void notificationCallback() {
     print('User clicked on the notification');
-  }
+}
 ```
+
 3. Start the location service :
 
 **Note**: Before starting the plugin make sure to have the necessary permissions. See example code for more detail.
